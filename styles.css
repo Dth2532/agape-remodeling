@@ -148,3 +148,4 @@ footer.site svg{width:18px;height:18px}
 }
 .svc>div,.step>div{display:flex;flex-direction:column;gap:10px}
 @media (max-width:760px){.svc>div,.step>div{gap:4px}}
+.thanks p a{white-space:nowrap}
